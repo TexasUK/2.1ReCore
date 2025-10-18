@@ -1,0 +1,39 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "EXIO/TCA9554PWR.c"
+        "LCD_Driver/ST7701S.c"
+        "Touch_Driver/CST820.c"
+        "Touch_Driver/esp_lcd_touch/esp_lcd_touch.c"
+        "LVGL_Driver/LVGL_Driver.c"
+        "I2C_Driver/I2C_Driver.c"
+        "PCF85063/PCF85063.c"
+        "QMI8658/QMI8658.c"
+        "GPS_BN280/GPS_BN280.c"
+        "BMP581/BMP581.c"
+        "SD_Card/SD_MMC.c"
+        "Navigation_UI/Navigation_UI.c"
+    INCLUDE_DIRS
+        "."
+        "./EXIO" "./LCD_Driver"
+        "./Touch_Driver"
+        "./Touch_Driver/esp_lcd_touch"
+        "./LVGL_Driver"
+        "./I2C_Driver"
+        "./PCF85063"
+        "./QMI8658"
+        "./SD_Card"
+        "./Navigation_UI"
+        "./GPS_BN280"
+        "./BMP581"
+    REQUIRES
+        driver
+        esp_timer
+        esp_lcd
+        lvgl
+        vfs
+        fatfs
+        sdmmc
+        spi_flash
+        # esp_adc  (only if/when you re-enable battery code)
+)

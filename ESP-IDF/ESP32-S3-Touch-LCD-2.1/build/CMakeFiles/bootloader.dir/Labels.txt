@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/CMakeFiles/bootloader
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/CMakeFiles/bootloader.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/CMakeFiles/bootloader-complete.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+D:/Documents/PlatformIO/Projects/2.1ReCore/ESP-IDF/ESP32-S3-Touch-LCD-2.1/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

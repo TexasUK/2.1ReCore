@@ -1,0 +1,17 @@
+dependencies:
+  idf:
+    source:
+      type: idf
+    version: 5.5.0
+  lvgl/lvgl:
+    dependencies: []
+    source:
+      path: D:\Documents\PlatformIO\Projects\2.1ReCore\ESP-IDF\ESP32-S3-Touch-LCD-2.1\components\lvgl__lvgl
+      type: local
+    version: 8.2.0
+direct_dependencies:
+- idf
+- lvgl/lvgl
+manifest_hash: d2b1b5f36bd89733da9cda0e0d99d0faa3c9515480bf87c9f806af1aafca1a5f
+target: esp32s3
+version: 2.0.0
